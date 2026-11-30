@@ -1,0 +1,9 @@
+.venv/
+Alltrainednetworks/
+__pycache__
+data_deep.pkl
+data_v4.pkl
+images_test.csv   
+labels_test.csv
+images_train.csv  
+labels_train.csv
