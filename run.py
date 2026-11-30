@@ -12,7 +12,7 @@ def d(i,y):
     return 0
 
 if __name__ == "__main__":
-    with open("data_deep.pkl","rb") as file:
+    with open("data_v4.pkl","rb") as file:
         n1 = pickle.load(file)
     for i in range(15):
         app = DrawMatrixApp()
